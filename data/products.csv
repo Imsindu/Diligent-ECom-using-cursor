@@ -1,0 +1,121 @@
+product_id,name,category,price,active
+PRD0119,Board Game Bundle,Kids,189.93,1
+PRD0073,Skincare Set,Beauty,377.04,1
+PRD0045,Air Purifier,Home,506.3,1
+PRD0017,STEM Toy Kit,Kids,290.84,1
+PRD0081,Wireless Headphones,Electronics,430.52,1
+PRD0025,Air Purifier,Home,154.44,0
+PRD0011,Electric Scooter,Outdoors,730.49,1
+PRD0021,Wireless Headphones,Electronics,168.14,1
+PRD0044,Fitness Tracker,Electronics,686.34,1
+PRD0027,Blender,Home,68.27,1
+PRD0040,Storybook Collection,Kids,418.46,1
+PRD0074,Hair Dryer,Beauty,21.45,1
+PRD0076,Facial Steamer,Beauty,101.09,1
+PRD0082,Bluetooth Speaker,Electronics,482.89,1
+PRD0055,Scented Candle Set,Beauty,413.43,1
+PRD0039,Board Game Bundle,Kids,618.46,1
+PRD0009,Camping Tent,Outdoors,224.77,1
+PRD0023,Smartwatch,Electronics,675.71,1
+PRD0075,Scented Candle Set,Beauty,366.84,1
+PRD0003,Smartwatch,Electronics,606.88,1
+PRD0114,Hair Dryer,Beauty,681.0,1
+PRD0102,Bluetooth Speaker,Electronics,280.13,1
+PRD0108,Robot Vacuum,Home,17.42,1
+PRD0001,Wireless Headphones,Electronics,49.55,1
+PRD0006,Espresso Machine,Home,544.23,1
+PRD0071,Electric Scooter,Outdoors,214.98,0
+PRD0018,Building Block Set,Kids,598.61,1
+PRD0026,Espresso Machine,Home,308.5,1
+PRD0050,Hiking Backpack,Outdoors,322.74,1
+PRD0031,Electric Scooter,Outdoors,293.74,0
+PRD0014,Hair Dryer,Beauty,248.64,1
+PRD0019,Board Game Bundle,Kids,124.8,1
+PRD0116,Facial Steamer,Beauty,271.0,0
+PRD0087,Blender,Home,213.55,1
+PRD0053,Skincare Set,Beauty,352.87,1
+PRD0054,Hair Dryer,Beauty,84.82,1
+PRD0090,Hiking Backpack,Outdoors,167.76,1
+PRD0016,Facial Steamer,Beauty,746.94,1
+PRD0097,STEM Toy Kit,Kids,334.83,1
+PRD0005,Air Purifier,Home,121.64,1
+PRD0092,Portable Grill,Outdoors,457.05,1
+PRD0030,Hiking Backpack,Outdoors,418.24,1
+PRD0063,Smartwatch,Electronics,152.0,1
+PRD0060,Storybook Collection,Kids,255.68,0
+PRD0010,Hiking Backpack,Outdoors,354.77,1
+PRD0008,Robot Vacuum,Home,573.2,1
+PRD0048,Robot Vacuum,Home,333.67,1
+PRD0098,Building Block Set,Kids,65.91,0
+PRD0038,Building Block Set,Kids,115.55,1
+PRD0047,Blender,Home,373.85,1
+PRD0084,Fitness Tracker,Electronics,686.71,1
+PRD0120,Storybook Collection,Kids,347.66,1
+PRD0107,Blender,Home,89.72,1
+PRD0029,Camping Tent,Outdoors,719.39,1
+PRD0004,Fitness Tracker,Electronics,366.66,1
+PRD0007,Blender,Home,96.56,1
+PRD0046,Espresso Machine,Home,577.77,1
+PRD0072,Portable Grill,Outdoors,671.35,1
+PRD0022,Bluetooth Speaker,Electronics,212.72,1
+PRD0059,Board Game Bundle,Kids,494.09,1
+PRD0079,Board Game Bundle,Kids,231.8,1
+PRD0094,Hair Dryer,Beauty,444.72,1
+PRD0083,Smartwatch,Electronics,273.3,0
+PRD0111,Electric Scooter,Outdoors,110.07,1
+PRD0069,Camping Tent,Outdoors,622.83,1
+PRD0095,Scented Candle Set,Beauty,699.36,1
+PRD0012,Portable Grill,Outdoors,632.76,1
+PRD0113,Skincare Set,Beauty,332.42,1
+PRD0062,Bluetooth Speaker,Electronics,412.34,1
+PRD0086,Espresso Machine,Home,228.6,1
+PRD0013,Skincare Set,Beauty,327.98,1
+PRD0099,Board Game Bundle,Kids,202.76,1
+PRD0015,Scented Candle Set,Beauty,678.0,1
+PRD0109,Camping Tent,Outdoors,748.29,1
+PRD0101,Wireless Headphones,Electronics,637.93,1
+PRD0066,Espresso Machine,Home,377.51,1
+PRD0100,Storybook Collection,Kids,158.57,1
+PRD0051,Electric Scooter,Outdoors,727.11,1
+PRD0089,Camping Tent,Outdoors,206.41,1
+PRD0115,Scented Candle Set,Beauty,339.63,1
+PRD0106,Espresso Machine,Home,36.65,1
+PRD0085,Air Purifier,Home,317.61,1
+PRD0034,Hair Dryer,Beauty,223.88,1
+PRD0077,STEM Toy Kit,Kids,403.93,1
+PRD0104,Fitness Tracker,Electronics,399.39,1
+PRD0088,Robot Vacuum,Home,219.48,1
+PRD0080,Storybook Collection,Kids,373.54,1
+PRD0070,Hiking Backpack,Outdoors,155.61,1
+PRD0024,Fitness Tracker,Electronics,439.23,1
+PRD0078,Building Block Set,Kids,730.86,1
+PRD0042,Bluetooth Speaker,Electronics,160.08,1
+PRD0002,Bluetooth Speaker,Electronics,165.67,1
+PRD0096,Facial Steamer,Beauty,313.72,1
+PRD0056,Facial Steamer,Beauty,748.56,1
+PRD0041,Wireless Headphones,Electronics,580.53,1
+PRD0037,STEM Toy Kit,Kids,711.92,1
+PRD0093,Skincare Set,Beauty,510.15,1
+PRD0057,STEM Toy Kit,Kids,178.22,1
+PRD0105,Air Purifier,Home,139.34,1
+PRD0033,Skincare Set,Beauty,694.63,1
+PRD0103,Smartwatch,Electronics,256.78,1
+PRD0112,Portable Grill,Outdoors,576.29,1
+PRD0067,Blender,Home,66.44,1
+PRD0035,Scented Candle Set,Beauty,335.03,1
+PRD0068,Robot Vacuum,Home,538.55,1
+PRD0064,Fitness Tracker,Electronics,258.79,1
+PRD0032,Portable Grill,Outdoors,166.39,1
+PRD0118,Building Block Set,Kids,371.32,1
+PRD0043,Smartwatch,Electronics,638.95,1
+PRD0091,Electric Scooter,Outdoors,600.51,1
+PRD0052,Portable Grill,Outdoors,115.91,1
+PRD0049,Camping Tent,Outdoors,392.82,1
+PRD0036,Facial Steamer,Beauty,89.81,1
+PRD0020,Storybook Collection,Kids,170.42,1
+PRD0028,Robot Vacuum,Home,401.37,1
+PRD0117,STEM Toy Kit,Kids,567.2,1
+PRD0110,Hiking Backpack,Outdoors,638.94,1
+PRD0058,Building Block Set,Kids,342.14,1
+PRD0061,Wireless Headphones,Electronics,311.17,1
+PRD0065,Air Purifier,Home,438.11,1
